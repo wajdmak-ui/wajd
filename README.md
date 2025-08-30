@@ -1,0 +1,2 @@
+# wajd
+beginner programmer -dreamer
